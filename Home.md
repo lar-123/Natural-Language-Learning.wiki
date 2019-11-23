@@ -4,3 +4,4 @@ Welcome to the Natural-Language-Learning wiki!
 * newList = [ ] 
 * newSet = { }
 * newDict = ( )
+* newTuple = ( ) 
